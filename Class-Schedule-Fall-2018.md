@@ -18,5 +18,14 @@ Mrs. Jacqueney
 ajacqueney@npsdnj.org  
 https://www.npsd.k12.nj.us/Domain/438  
 
+### Social Studies
+Mr. Barnes  
+ebarnes@npsdnj.org  
+https://www.npsd.k12.nj.us/Domain/541  
+
+### Spanish
+Mr. Bennington  
+tbennington@npsdnj.org  
+https://www.npsd.k12.nj.us/Domain/235  
 
 
