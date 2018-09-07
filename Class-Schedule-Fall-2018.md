@@ -1,11 +1,9 @@
 Create an entry for each class as follows: 
 
-## Language Arts
+### Language Arts
 
-Mrs. Izbicki
+Period 3  
+Mrs. Izbicki  
+dizbicki@npsdnj.org  
+https://www.npsd.k12.nj.us/Domain/526  
 
-dizbicki@npsdnj.org
-
-https://www.npsd.k12.nj.us/Domain/526
-
-Period 3
