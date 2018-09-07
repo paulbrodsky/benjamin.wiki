@@ -7,6 +7,8 @@
    * For each issue, include screen shots or photos
    * If there is no homework for a class for a particular day, create the issue anyway with screen shots or photos
 
-3. When you begin working on a task, place it in the in progress column. When completed, place it in the done column.
+3. When you begin working on a task, place it in the in progress column.
 
-4. Homework continues for at least 1.5 hours. If you have no assignments, study or review materials.
+4. When a task is completed, place it in the QA column. Attach any screen shots or photos of the completed work. For essays, attach a link to the Google document.
+
+5. Homework continues for at least 1.5 hours. If you have no assignments, study or review materials.
