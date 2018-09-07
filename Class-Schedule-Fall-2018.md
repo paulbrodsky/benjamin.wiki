@@ -1,9 +1,9 @@
-Create an entry for each class as follows: 
-
 ### Language Arts
+Mrs. Millard  
+wmillard@npsdnj.org  
+https://www.npsd.k12.nj.us/Domain/686  
 
-Period 3  
-Mrs. Izbicki  
-dizbicki@npsdnj.org  
-https://www.npsd.k12.nj.us/Domain/526  
-
+### Science
+Mrs. Leah Bromley  
+lbromley@npsdnj.org  
+https://www.npsd.k12.nj.us/Domain/523  
