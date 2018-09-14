@@ -6,6 +6,7 @@
    * Create a separate issue for any homework that takes longer than one day. For example any tests you're studying for or long running projects you're working on.
    * For each issue, include screen shots or photos.
    * If there is no homework for a class for a particular day, create the issue anyway with screen shots or photos.
+   * Add issues for any tests or quizzes that are coming up.
 
 3. When you begin working on a task, place it in the in progress column.
 
